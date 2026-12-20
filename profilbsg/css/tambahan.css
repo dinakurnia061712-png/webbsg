@@ -1,0 +1,144 @@
+.alert {
+  padding: 12px 16px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.alert-sukses { background: #e7f7ee; color: #1a7f45; border: 1px solid #b9e6cb; }
+.alert-error  { background: #fdecea; color: #b3261e; border: 1px solid #f5c2be; }
+
+.field-error {
+  display: block;
+  margin-top: 5px;
+  color: #d93025;
+  font-size: 12px;
+  font-weight: 600;
+}
+.is-invalid { border-color: #d93025 !important; }
+.char-count {
+  display: block;
+  margin-top: 4px;
+  text-align: right;
+  color: #7a8799;
+  font-size: 12px;
+}
+
+.form-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d6dfeb;
+  border-radius: 7px;
+  outline: none;
+  background-color: #ffffff;
+  color: #14213d;
+  font-size: 13px;
+}
+.form-group select:focus {
+  border-color: #0866ff;
+  box-shadow: 0 0 0 3px rgba(8, 102, 255, 0.1);
+}
+
+.btn-sm { min-height: 38px; padding: 0 18px; font-size: 13px; }
+.btn-light {
+  color: #14213d;
+  background-color: #eef2f8;
+  border: 1px solid #d6dfeb;
+}
+.btn-light:hover { background-color: #e1e8f3; }
+
+.login-wrap { max-width: 520px; }
+.login-judul { margin-bottom: 4px; font-size: 26px; color: #14213d; }
+.login-info { margin-bottom: 20px; color: #5f6b7a; font-size: 14px; }
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+.toolbar-center { justify-content: center; }
+.toolbar input[type="search"] {
+  flex: 1 1 260px;
+  max-width: 380px;
+  padding: 10px 14px;
+  border: 1px solid #d6dfeb;
+  border-radius: 8px;
+  outline: none;
+  font-size: 13px;
+  background-color: #ffffff;
+  color: #14213d;
+}
+.toolbar input[type="search"]:focus {
+  border-color: #0866ff;
+  box-shadow: 0 0 0 3px rgba(8, 102, 255, 0.1);
+}
+
+.pesan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+.pesan-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px;
+  border: 1px solid #e3e9f2;
+  border-radius: 14px;
+  background-color: #ffffff;
+  box-shadow: 0 8px 25px rgba(20, 33, 61, 0.07);
+}
+.pesan-isi { color: #27364d; font-size: 15px; line-height: 1.6; font-style: italic; }
+.pesan-meta { margin-top: auto; color: #7a8799; font-size: 12px; }
+
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+.member-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 24px 18px;
+  text-align: center;
+  border: 1px solid #e3e9f2;
+  border-radius: 14px;
+  background-color: #ffffff;
+  box-shadow: 0 8px 25px rgba(20, 33, 61, 0.07);
+  transition: transform 0.3s ease;
+}
+.member-card:hover { transform: translateY(-5px); }
+.member-card h3 { font-size: 17px; color: #14213d; }
+.avatar {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0866ff, #6c2cff);
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 800;
+}
+.member-card .badge { align-self: center; }
+.member-asal { color: #5f6b7a; font-size: 13px; }
+.member-motto { color: #27364d; font-size: 13px; font-style: italic; }
+
+html.js-dark .alert-sukses { background: #11291c; color: #6fdc9b; border-color: #1f5237; }
+html.js-dark .alert-error  { background: #301412; color: #ff8a80; border-color: #6b2a25; }
+html.js-dark .char-count { color: #8396b3; }
+html.js-dark .login-judul { color: #f1f5fb; }
+html.js-dark .login-info { color: #9fb0c8; }
+html.js-dark .form-group select,
+html.js-dark .toolbar input[type="search"] { background-color: #0b1220; border-color: #2a3a58; color: #e6edf7; }
+html.js-dark .btn-light { background-color: #16233b; border-color: #2a3a58; color: #d5deec; }
+html.js-dark .pesan-card,
+html.js-dark .member-card { background-color: #111c30; border-color: #22304d; box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35); }
+html.js-dark .pesan-isi,
+html.js-dark .member-motto { color: #d5deec; }
+html.js-dark .member-card h3 { color: #f1f5fb; }
+html.js-dark .member-asal { color: #9fb0c8; }

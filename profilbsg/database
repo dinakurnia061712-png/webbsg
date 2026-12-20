@@ -1,0 +1,49 @@
+-- Database Proyek 2 - BSG.06
+CREATE DATABASE IF NOT EXISTS bsg06_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE bsg06_db;
+
+-- Tabel 1: anggota (data anggota Generation 06)
+CREATE TABLE IF NOT EXISTS anggota (
+  id         INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  nama       VARCHAR(100) NOT NULL,
+  jabatan    VARCHAR(50)  NOT NULL DEFAULT 'Anggota',
+  asal       VARCHAR(100) DEFAULT NULL,
+  motto      VARCHAR(150) DEFAULT NULL,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB;
+
+-- Tabel 2: pesan (pesan & kesan dari form kontak)
+CREATE TABLE IF NOT EXISTS pesan (
+  id         INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  nama       VARCHAR(100)  NOT NULL,
+  email      VARCHAR(100)  NOT NULL,
+  pesan      VARCHAR(1000) NOT NULL,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB;
+
+-- Tabel 3: kenangan (cerita kenangan dari form di halaman Services)
+CREATE TABLE IF NOT EXISTS kenangan (
+  id         INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  nama       VARCHAR(100)  NOT NULL,
+  judul      VARCHAR(120)  NOT NULL,
+  kategori   VARCHAR(30)   NOT NULL DEFAULT 'Lainnya',
+  cerita     VARCHAR(2000) NOT NULL,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB;
+
+-- Data contoh (ganti dengan data asli)
+INSERT INTO anggota (nama, jabatan, asal, motto) VALUES
+ ('Varel Gusvino', 'Ketua', 'koto baru', 'Elok sariang, buruak sarisau'),
+ ('Nabil Gunawan', 'Wakil Ketua', 'Surian', 'Bersama kita kuat'),
+ ('Muthiah Mazidah', 'Sekretaris PK', 'Lolo', 'Selalu ada untuk teman'),
+ ('Latifah Ambriadi', 'Sekretaris MIPA', 'Surian', 'Selalu ada untuk teman'),
+ ('Dina Kurnia', 'Bendahara', 'Sungai Kalu', 'Selalu ada untuk teman');
+ 
+INSERT INTO pesan (nama, email, pesan) VALUES
+ ('hawa', 'hawa123@gmail.com', 'Semoga BSG.06 makin solid dan kompak terus!');
+
+INSERT INTO kenangan (nama, judul, kategori, cerita) VALUES
+ ('hawa', 'Hari Pertama Bersama', 'Kegiatan', 'Hari pertama kami berkumpul penuh canggung, tapi justru dari situ semua cerita BSG.06 dimulai.');
